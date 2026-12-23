@@ -20,7 +20,7 @@ jobs:
       - name: Dotnet CI
         uses: ./.github/actions/dotnet-ci
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: 11.0.x
 
   automerge:
     needs: build
