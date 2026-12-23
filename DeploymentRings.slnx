@@ -11,18 +11,17 @@
   <Folder Name="/.github/">
     <File Path=".github/copilot-instructions.md" />
     <File Path=".github/dependabot.yml" />
-    <Folder Name="/.github/actions/">
-      <Folder Name="/.github/actions/dotnet-ci/">
-        <File Path=".github/actions/dotnet-ci/action.yml" />
-      </Folder>
-    </Folder>
-    <Folder Name="/.github/workflows/">
-      <File Path=".github/workflows/push_pull.yml" />
-      <File Path=".github/workflows/release.yml" />
-    </Folder>
-    <Folder Name="/.github/scripts/">
-      <File Path=".github/scripts/check-solution-items.ps1" />
-    </Folder>
+  </Folder>
+  <Folder Name="/.github/actions/" />
+  <Folder Name="/.github/actions/dotnet-ci/">
+    <File Path=".github/actions/dotnet-ci/action.yml" />
+  </Folder>
+  <Folder Name="/.github/workflows/">
+    <File Path=".github/workflows/push_pull.yml" />
+    <File Path=".github/workflows/release.yml" />
+  </Folder>
+  <Folder Name="/.github/scripts/">
+    <File Path=".github/scripts/check-solution-items.ps1" />
   </Folder>
   <Project Path="DeploymentRings.Test/DeploymentRings.Test.csproj" />
   <Project Path="DeploymentRings/DeploymentRings.csproj" />
