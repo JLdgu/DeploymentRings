@@ -5,6 +5,5 @@
   <ItemGroup>
     <PackageVersion Include="CsvHelper" Version="34.1.0" />
     <PackageVersion Include="TUnit" Version="1.90.1" />
-    <PackageVersion Include="Velopack" Version="1.2.161" />
   </ItemGroup>
 </Project>
