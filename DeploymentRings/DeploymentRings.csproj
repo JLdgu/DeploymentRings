@@ -4,10 +4,7 @@
     <Authors>Jonathan Linstead</Authors>
     <Company>Devon County Council</Company>
     <Copyright>Copyright © 2026 Devon County Council</Copyright>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net11.0</TargetFramework>
     <SelfContained>false</SelfContained>
     <Version>0.612.16</Version>
   </PropertyGroup>
