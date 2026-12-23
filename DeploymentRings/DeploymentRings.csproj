@@ -1,16 +1,20 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-	<Authors>Jonathan Linstead</Authors>
-	<Company>Devon County Council</Company>
-	<Copyright>Copyright © 2026 Devon County Council</Copyright>
+    <Authors>Jonathan Linstead</Authors>
+    <Company>Devon County Council</Company>
+    <Copyright>Copyright © 2026 Devon County Council</Copyright>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
     <OutputType>Exe</OutputType>
-	<Version>0.611.01</Version>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <TargetFramework>net11.0</TargetFramework>
+    <SelfContained>false</SelfContained>
+    <Version>0.612.16</Version>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="CsvHelper" />
     <PackageReference Include="Velopack" />
   </ItemGroup>
-
 </Project>
