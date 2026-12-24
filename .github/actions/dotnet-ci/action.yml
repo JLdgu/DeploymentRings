@@ -5,6 +5,9 @@ inputs:
     description: .NET SDK version to install
     required: false
     default: 11.0.x
+  github-token:
+    description: GitHub token for publishing test reports to pull requests
+    required: false
 runs:
   using: composite
   steps:
@@ -21,6 +24,15 @@ runs:
       shell: pwsh
       run: dotnet build --no-restore
 
+    - name: Enable Test Report Artifact Upload
+      uses: actions/github-script@v7
+      with:
+        script: |
+          core.exportVariable('ACTIONS_RUNTIME_TOKEN', process.env['ACTIONS_RUNTIME_TOKEN']);
+          core.exportVariable('ACTIONS_RESULTS_URL', process.env['ACTIONS_RESULTS_URL']);
+
     - name: Test
       shell: pwsh
       run: dotnet test --no-build --verbosity normal
+      env:
+        GITHUB_TOKEN: ${{ inputs.github-token }}

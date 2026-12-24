@@ -9,6 +9,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -21,6 +24,7 @@ jobs:
         uses: ./.github/actions/dotnet-ci
         with:
           dotnet-version: 11.0.x
+          github-token: ${{ github.event_name == 'pull_request' && secrets.GITHUB_TOKEN || '' }}
 
   automerge:
     needs: build
