@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PhoneAssistant Installation Guide</title>
+    <style>
+        body {
+            font-family: Arial,'Segoe UI',sans-serif;
+            background: #f4f7fb;
+            color: #243247;
+            margin: 0;
+            padding: 28px 16px
+        }
+
+        main {
+            max-width: 850px;
+            margin: auto;
+            padding: 32px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 18px #0001
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 18px
+        }
+
+            header img {
+                width: 55px;
+                height: auto
+            }
+
+        h1 {
+            color: #123d68;
+            font-size: 1.8rem
+        }
+
+        h2 {
+            color: #155486;
+            border-bottom: 2px solid #dce8f2;
+            padding-bottom: 8px;
+            margin-top: 32px
+        }
+
+        li {
+            line-height: 1.6;
+            margin: 12px 0
+        }
+
+        .path, pre {
+            display: block;
+            background: #f0f4f8;
+            border-radius: 5px;
+            padding: 12px;
+            overflow-wrap: anywhere;
+            white-space: pre-wrap;
+            font-family: Consolas,monospace;
+            font-size: .92em
+        }
+
+        pre {
+            border-left: 4px solid #2874aa
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white
+            }
+
+            main {
+                box-shadow: none;
+                padding: 0
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>DeploymentRings Instructions</h1>
+        </header>
+        <h2>1. Prerequisites</h2>
+        <p>From a local administrator PowerShell session (LAPS password required), run:<pre>winget install Microsoft.DotNet.DesktopRuntime.11</pre></p>        
+        <h2>2. Install DeploymentRings</h2>
+        <p>In File Explorer, copy the DeploymentRings the folder at:</p>
+        <pre class="path">K:\FITProject\ICTS\Mobile Phones</pre>
+        <p>To:</p>
+        <pre class="path">C:\Users\<i>user name</i>\AppData\Local</pre>
+        <h2>3. Create Intune Export of Apple Devices</h2>
+        <p>From Intune (with Admin privileges) navigate to</p>
+        <ul>
+            <li>Devices</li>
+            <li>Apple Mobile</li>
+            <li>Export</li>
+            <li>Export Options choose <strong>Include all inventory data in the exported file</strong></li>
+        </ul>
+    <p>This will create a <em>.zip</em> file in your <strong>Downloads</strong> folder</p>
+    <h2>4. Run DeploymentRings</h2>
+
+    <p>
+        Open a Terminal or Powershell session in:</p>
+    <pre class="path">C:\Users\<i>user name</i>\AppData\Local\DeploymentRings</pre>
+        <p>Then run the application.</p>
+    <pre>./DeploymentRings.exe</pre>
+    <p>
+        This will create a <em>.csv</em> file in <strong>Downloads</strong> that can be 
+        opened in Excel to view the latest number of devices at each iOS version by 
+        deployment ring.</p>
+</main>
+</body>
+</html>

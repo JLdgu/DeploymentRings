@@ -6,7 +6,7 @@
     <Copyright>Copyright © 2026 Devon County Council</Copyright>
     <OutputType>Exe</OutputType>
     <SelfContained>false</SelfContained>
-    <Version>0.612.16</Version>
+    <Version>0.612.24</Version>
   </PropertyGroup>
 
   <ItemGroup>

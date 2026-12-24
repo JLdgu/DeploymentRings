@@ -1,6 +1,13 @@
-﻿using DeploymentRings;
-using System.IO.Compression;
+﻿using System.IO.Compression;
+using System.Reflection;
 using System.Text;
+using DeploymentRings;
+
+string? appVersion = Assembly.GetExecutingAssembly()
+    .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?
+    .InformationalVersion;
+
+Console.WriteLine("Application Version: {0}", appVersion);
 
 string downloadsFolder = Path.Combine(
     Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),
